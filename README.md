@@ -1,7 +1,7 @@
 # claude-code-workflow
 
-Claude Code 로 개인 프로젝트를 만들고 운영하면서 굳어진 작업 방식입니다.
-직접 정한 규칙과, 가져다 쓰는 것을 구분해 적었습니다.
+Claude Code 로 개인 프로젝트를 만들고 운영하면서 쌓인 작업 방식입니다.
+계획과 실행을 나누는 기준은 제가 정했고, 실수 기록의 문장은 제가 틀린 점을 지적하면 Claude Code 가 적었습니다. 가져다 쓰는 것은 따로 구분해 적었습니다.
 
 ## 1. 계획은 큰 모델, 실행은 작은 모델 — [`orchestration.md`](orchestration.md) · [`agents/worker.md`](agents/worker.md)
 
